@@ -1,0 +1,15 @@
+[project]
+name = "stockflow-backend"
+version = "0.1.0"
+description = "Inventory and order management REST API built with FastAPI and PostgreSQL."
+readme = "README.md"
+authors = [
+    { name = "Luis Miguel Gonzalez", email = "luismimultimedia@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.170.1",
+]
+
+[tool.fastapi]
+entrypoint = "src.main:app"
