@@ -1,9 +1,13 @@
 from fastapi import FastAPI
+from src.core.config import get_settings
+
+settings = get_settings()
 
 app = FastAPI(
-    title="Stockflow API",
+    title=settings.app_name,
     description="Inventory and order management system.",
-    version="0.1.0",
+    version=settings.app_version,
+    debug=settings.debug,
 )
 
 @app.get("/health", tags=["Health"])
